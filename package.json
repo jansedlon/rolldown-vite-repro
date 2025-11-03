@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-sandbox",
+  "version": "1.0.0",
+  "description": "",
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.1.20"
+    }
+  },
+  "scripts": {
+    "dev": "turbo run dev"
+  },
+  "dependencies": {
+    "turbo": "^2.6.0"
+  },
+  "packageManager": "pnpm@10.20.0"
+}
