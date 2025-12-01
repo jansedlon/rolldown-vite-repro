@@ -4,8 +4,11 @@
   "description": "",
   "pnpm": {
     "overrides": {
-      "vite": "npm:rolldown-vite@7.1.20"
-    }
+      "vite": "npm:rolldown-vite@7.2.8"
+    },
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   },
   "scripts": {
     "dev": "turbo run dev"

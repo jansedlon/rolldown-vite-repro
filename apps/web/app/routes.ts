@@ -1,3 +1,3 @@
-import { type RouteConfig, index } from "@react-router/dev/routes";
+import { type RouteConfig, index } from "@remix-run/route-config";
 
 export default [index("routes/home.tsx")] satisfies RouteConfig;
